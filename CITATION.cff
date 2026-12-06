@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use GEOSAR in your research or engineering workflows, please cite it as below."
+type: software
+title: "GEOSAR: Map-Coordinate SpaceNet 9 SAR-Optical Co-Registration"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/human1sh/GEOSAR"
+authors:
+  - family-names: Bhisikar
+    given-names: Himanshu Abhay
+    orcid: "https://orcid.org/0000-0001-9477-1057"
